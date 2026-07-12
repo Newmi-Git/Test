@@ -22,3 +22,8 @@ breadth = 12
 
 if breadth == 11:
     print("breadth equals to 11")
+    
+def weather_message():
+    print("Today it will be 30C")
+   
+    weather_message()
